@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <i>Refactoring the world, one little commit at a time.</i>
+  <i>Somewhere between code and dreams. ♡</i>
 </p>
 
 <div align="center">
