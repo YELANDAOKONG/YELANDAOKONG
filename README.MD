@@ -30,6 +30,45 @@
 
 </div>
 
+<!--
+
+<div align="center">
+
+<p>✧ ────── ୨୧ ────── ✧</p>
+
+<sub>W E L C O M E　T O　M Y　L I T T L E　W O R L D</sub>
+
+<h2>夜空シズク</h2>
+
+<p>
+  <sub>Y o z o r a　S h i z u k u</sub>
+</p>
+
+<p>
+  <strong>Software Engineer · .NET & AI Developer</strong><br>
+  <sub>she/her · 🏳️‍⚧️ · @YELANDAOKONG</sub>
+</p>
+
+<p>
+  <i>Somewhere between code and dreams. ♡</i>
+</p>
+
+<p>
+  <a href="https://page.dkos.xyz/">Website</a>
+  &nbsp; ♡ &nbsp;
+  <a href="https://blog.dkos.xyz/">Blog</a>
+  &nbsp; ♡ &nbsp;
+  <a href="https://github.com/YELANDAOKONG/Projects">Projects</a>
+  &nbsp; ♡ &nbsp;
+  <a href="https://github.com/YELANDAOKONG-ORGANIZATION/">Organization</a>
+</p>
+
+<p>✧ ────── ♡ ────── ✧</p>
+
+</div>
+
+-->
+
 
 ## 💫 About Me
 
