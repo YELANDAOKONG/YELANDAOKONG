@@ -22,8 +22,9 @@
 </p>
 
 [![Website](https://img.shields.io/badge/Website-557FA5?style=flat-square&logo=googlechrome&logoColor=white)](https://page.dkos.xyz/)
-[![Blog](https://img.shields.io/badge/Blog-AC7293?style=flat-square&logo=wordpress&logoColor=white)](https://blog.dkos.xyz/)
-[![Gravatar](https://img.shields.io/badge/Gravatar-9482C9?style=flat-square&logo=gravatar&logoColor=white)](https://gravatar.com/yelandaokong)
+[![Blog](https://img.shields.io/badge/Blog-9482C9?style=flat-square&logo=rss&logoColor=white)](https://next.dkos.xyz/)
+[![Blog (Classic)](https://img.shields.io/badge/Blog%20%28Classic%29-AC7293?style=flat-square&logo=wordpress&logoColor=white)](https://blog.dkos.xyz/)
+[![Gravatar](https://img.shields.io/badge/Gravatar-7298B8?style=flat-square&logo=gravatar&logoColor=white)](https://gravatar.com/yelandaokong)
 [![Projects](https://img.shields.io/badge/Projects-8B77B6?style=flat-square&logo=github&logoColor=white)](https://github.com/YELANDAOKONG/Projects)
 [![Organization](https://img.shields.io/badge/Organization-79738F?style=flat-square&logo=github&logoColor=white)](https://github.com/YELANDAOKONG-ORGANIZATION/)
 
