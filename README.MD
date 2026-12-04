@@ -1,28 +1,34 @@
 
-<h1 align="center">☁️ 夜空シズク ♡</h1>
-
-<p align="center">
-  <b>Yozora Shizuku · YELANDAOKONG</b><br>
-  Software Engineer · Full Stack & AI Developer<br>
-  <sub>she/her · 🏳️‍⚧️ · 🐾</sub>
-</p>
-
-<p align="center">
-  <i>Somewhere between code and dreams. ♡</i>
-</p>
-
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-397C9F?style=flat-square)](https://page.dkos.xyz/)
-[![Blog](https://img.shields.io/badge/Blog-A75479?style=flat-square)](https://blog.dkos.xyz/)
-[![Projects](https://img.shields.io/badge/Projects-7864AC?style=flat-square)](https://github.com/YELANDAOKONG/Projects)
-[![Organization](https://img.shields.io/badge/Organization-64627D?style=flat-square&logo=github)](https://github.com/YELANDAOKONG-ORGANIZATION/)
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/header-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./assets/header-light.svg"
+  />
+  <img
+    width="100%"
+    alt="夜空シズク · Yozora Shizuku · Software Engineer"
+    src="./assets/header-light.svg"
+  />
+</picture>
+
+<p>
+  <sub>she/her · 🏳️‍⚧️ · 🐾 · @YELANDAOKONG</sub>
+</p>
+
+[![Website](https://img.shields.io/badge/Website-557FA5?style=flat-square&logo=googlechrome&logoColor=white)](https://page.dkos.xyz/)
+[![Blog](https://img.shields.io/badge/Blog-AC7293?style=flat-square&logo=wordpress&logoColor=white)](https://blog.dkos.xyz/)
+[![Gravatar](https://img.shields.io/badge/Gravatar-9482C9?style=flat-square&logo=gravatar&logoColor=white)](https://gravatar.com/yelandaokong)
+[![Projects](https://img.shields.io/badge/Projects-8B77B6?style=flat-square&logo=github&logoColor=white)](https://github.com/YELANDAOKONG/Projects)
+[![Organization](https://img.shields.io/badge/Organization-79738F?style=flat-square&logo=github&logoColor=white)](https://github.com/YELANDAOKONG-ORGANIZATION/)
 
 </div>
 
-<!-- > The reason for creating this 'organization' is that Github cannot fork the same repository twice. -->
-
-</div>
 
 ## 💫 About Me
 
