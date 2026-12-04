@@ -142,13 +142,12 @@
       />
       <img
         width="100%"
-        alt="Explore my project collection"
+        alt="Explore my projects"
         src="./assets/projects-light.svg"
       />
     </picture>
   </a>
 </div>
-
 
 <!--
 
