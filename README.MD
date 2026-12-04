@@ -145,7 +145,7 @@
 -->
 
 
-## 🔐 OpenPGP Public Keys
+## 🔐 Certificates / Public Keys
 
 | Key | Fingerprint | Download |
 | :--- | :--- | :---: |
