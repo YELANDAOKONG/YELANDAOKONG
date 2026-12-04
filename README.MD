@@ -150,12 +150,51 @@
 
 ## 🔐 Certificates / Public Keys
 
+<!--
+
 | Key | Fingerprint | Download |
 | :--- | :--- | :---: |
 | YLDK-PUBLIC | `CD05 7731 0D45 E6AF 6565 51D7 1CBC 3D7C 0A70 2D6E` | [.asc](./files/YLDK-PUBLIC.asc) |
 | YLDK-PUBLIC-PLUS | `8382 A4C4 7DB0 033B AB18 FD2E 9D96 9951 0960 1B29` | [.asc](./files/YLDK-PUBLIC-PLUS.asc) |
 | YLDK-CODE | `831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403` | [.asc](./files/YLDK-CODE.asc) |
 | YLDK-CODE-NEXT | `3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E` | [.asc](./files/YLDK-CODE-NEXT.asc) |
+
+-->
+
+
+<h2>🔐 Certificates / Public Keys</h2>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="25%" align="left">Key</th>
+      <th width="60%" align="left">Fingerprint</th>
+      <th width="15%" align="center">Download</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>YLDK-PUBLIC</td>
+      <td><code>CD05 7731 0D45 E6AF 6565 51D7 1CBC 3D7C 0A70 2D6E</code></td>
+      <td align="center"><a href="./files/YLDK-PUBLIC.asc">.asc</a></td>
+    </tr>
+    <tr>
+      <td>YLDK-PUBLIC-PLUS</td>
+      <td><code>8382 A4C4 7DB0 033B AB18 FD2E 9D96 9951 0960 1B29</code></td>
+      <td align="center"><a href="./files/YLDK-PUBLIC-PLUS.asc">.asc</a></td>
+    </tr>
+    <tr>
+      <td>YLDK-CODE</td>
+      <td><code>831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403</code></td>
+      <td align="center"><a href="./files/YLDK-CODE.asc">.asc</a></td>
+    </tr>
+    <tr>
+      <td>YLDK-CODE-NEXT</td>
+      <td><code>3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E</code></td>
+      <td align="center"><a href="./files/YLDK-CODE-NEXT.asc">.asc</a></td>
+    </tr>
+  </tbody>
+</table>
 
 
 
