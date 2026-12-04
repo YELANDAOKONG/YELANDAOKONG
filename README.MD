@@ -41,75 +41,38 @@
 
 ## 📈 Github Statistics
 
-<!--
-
-<div align="center">
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-status.dkos.xyz/api?username=YELANDAOKONG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER"
-    />
-    <img
-      height="195"
-      src="https://github-status.dkos.xyz/api?username=YELANDAOKONG&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER"
-    />
-  </picture>
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-status.dkos.xyz/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=tokyonight&hide_border=true"
-    />
-    <img
-      height="195"
-      src="https://github-status.dkos.xyz/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=radical&hide_border=true"
-    />
-  </picture>
-
-</div>
-
--->
+<!-- https://github-status.dkos.xyz/ -->
 
 
 <div align="center">
 
-<table>
-<tr>
-<td>
-
-[![夜喵稻空's GitHub Stats](https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER#gh-dark-mode-only)](https://github.com/YELANDAOKONG#gh-dark-mode-only)
-[![夜喵稻空's GitHub Stats](https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=default&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER#gh-light-mode-only)](https://github.com/YELANDAOKONG#gh-light-mode-only)
-
-</td>
-<td>
-
-[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=tokyonight&hide_border=true#gh-dark-mode-only)](https://github.com/YELANDAOKONG#gh-dark-mode-only)
-[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=default&hide_border=true#gh-light-mode-only)](https://github.com/YELANDAOKONG#gh-light-mode-only)
-
-</td>
-</tr>
-</table>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&custom_title=Shizuku%27s%20GitHub%20Journey"
+  />
+  <img
+    width="54%"
+    alt="Shizuku's GitHub statistics"
+    src="https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=default&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&title_color=7864AC&icon_color=A75479&bg_color=F5F1FC&custom_title=Shizuku%27s%20GitHub%20Journey"
+  />
+</picture>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=tokyonight&hide_border=true"
+  />
+  <img
+    width="43%"
+    alt="Most used languages"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=default&hide_border=true&title_color=7864AC&bg_color=F5F1FC"
+  />
+</picture>
 
 </div>
 
 ---
 
-<!--
-
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-activity-graph.vercel.app/graph?username=YELANDAOKONG&theme=react-dark&bg_color=20232a&hide_border=true&theme=tokyonight"
-    />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=YELANDAOKONG&theme=react-dark&bg_color=20232a&hide_border=true&theme=radical" />
-  </picture>
-</div>
-
----
-
--->
 
 ## 🚀 Featured Projects
 > Explore my full curated project directory at **[Projects](https://github.com/YELANDAOKONG/Projects)** 📑
