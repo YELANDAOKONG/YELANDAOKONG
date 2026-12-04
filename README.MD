@@ -127,8 +127,6 @@
   </picture>
 </div>
 
----
-
 ## 💎 Project Collection
 
 <div align="center">
