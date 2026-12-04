@@ -90,7 +90,11 @@
 
 ## 🧩 Technologies & Tools
 
+<div align="center">
+
 ![Skills](https://skillicons.dev/icons?i=dotnet,cs,java,kotlin,python,rust,js,ts,c,cpp,go,swift,lua,html,css,nodejs,vue,react,nextjs,nuxtjs,vite,webpack,bootstrap,tailwind,htmx,spring,express,fastapi,flask,electron,gtk,tauri,wordpress,sqlite,mysql,postgres,mongodb,redis,docker,kubernetes,nginx,cloudflare,workers,ipfs,jenkins,githubactions,git,github,gitlab,linux,debian,ubuntu,arch,mint,kali,nix,windows,apple,bash,powershell,rider,visualstudio,vscode,idea,androidstudio,pycharm,clion,webstorm,vim,neovim,sublime,gradle,maven,cmake,npm,pnpm,md,regex,svg,postman,wasm,sass,pinia,arduino,raspberrypi,figma,blender,godot,unity,unreal&perline=15)
+
+</div>
 
 ## ✨ GitHub Statistics
 
