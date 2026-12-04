@@ -18,7 +18,7 @@
 </picture>
 
 <p>
-  <sub>she/her · 🏳️‍⚧️ · 🐾 · @YELANDAOKONG</sub>
+  <sub>She/Her · 🏳️‍⚧️ · 🐾 · @YELANDAOKONG</sub>
 </p>
 
 [![Website](https://img.shields.io/badge/Website-557FA5?style=flat-square&logo=googlechrome&logoColor=white)](https://page.dkos.xyz/)
