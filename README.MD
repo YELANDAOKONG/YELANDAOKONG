@@ -1,23 +1,26 @@
-<h2 align="center">📑 YELANDAOKONG | Software Engineer 💻</h2>
+
+<h1 align="center">☁️ 夜空シズク ♡</h1>
 
 <p align="center">
-  <strong>Refactoring the World with Code.</strong><br>
-  Full Stack Developer & Open Source Enthusiast
+  <b>Yozora Shizuku · YELANDAOKONG</b><br>
+  Software Engineer · Full Stack & AI Developer<br>
+  <sub>she/her · 🏳️‍⚧️ · 🐾</sub>
 </p>
 
-<!-- ## 👋 Welcome to My Github -->
+<p align="center">
+  <i>Refactoring the world, one little commit at a time.</i>
+</p>
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/🌐_Website-Page.dkos.xyz-blue?style=for-the-badge)](https://page.dkos.xyz/)
-[![Blog](https://img.shields.io/badge/📝_Blog-blog.dkos.xyz-orange?style=for-the-badge)](https://blog.dkos.xyz/)
-[![Organization](https://img.shields.io/badge/🏢_Organization-GitHub-black?style=for-the-badge)](https://github.com/YELANDAOKONG-ORGANIZATION/)
+[![Website](https://img.shields.io/badge/Website-397C9F?style=flat-square)](https://page.dkos.xyz/)
+[![Blog](https://img.shields.io/badge/Blog-A75479?style=flat-square)](https://blog.dkos.xyz/)
+[![Projects](https://img.shields.io/badge/Projects-7864AC?style=flat-square)](https://github.com/YELANDAOKONG/Projects)
+[![Organization](https://img.shields.io/badge/Organization-64627D?style=flat-square&logo=github)](https://github.com/YELANDAOKONG-ORGANIZATION/)
 
-<!--
-[![Projects](https://img.shields.io/badge/📦_Projects-Collection-purple?style=for-the-badge)](https://github.com/YELANDAOKONG/Projects)
--->
+</div>
 
-> The reason for creating this 'organization' is that Github cannot fork the same repository twice.
+<!-- > The reason for creating this 'organization' is that Github cannot fork the same repository twice. -->
 
 </div>
 
