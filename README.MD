@@ -130,6 +130,7 @@
 ## 🚀 Featured Projects
 > Explore my full curated project directory at **[Projects](https://github.com/YELANDAOKONG/Projects)** 📑
 
+<!--
 
 ## 🔏 Certificates
 
@@ -140,3 +141,16 @@
 > **OpenGPG Fingerprint:** **831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403** (YLDK-CODE) [[Certificate]](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE.asc)
 
 > **OpenGPG Fingerprint:** **3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E** (YLDK-CODE) [[Certificate]](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-NEXT.asc)
+
+-->
+
+
+## 🔐 OpenPGP Public Keys
+
+| Key | Fingerprint | Download |
+| :--- | :--- | :---: |
+| YLDK-PUBLIC | `CD05 7731 0D45 E6AF 6565 51D7 1CBC 3D7C 0A70 2D6E` | [.asc](./files/YLDK-PUBLIC.asc) |
+| YLDK-PUBLIC-PLUS | `8382 A4C4 7DB0 033B AB18 FD2E 9D96 9951 0960 1B29` | [.asc](./files/YLDK-PUBLIC-PLUS.asc) |
+| YLDK-CODE | `831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403` | [.asc](./files/YLDK-CODE.asc) |
+| YLDK-CODE-NEXT | `3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E` | [.asc](./files/YLDK-CODE-NEXT.asc) |
+
