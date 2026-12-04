@@ -154,3 +154,26 @@
 | YLDK-CODE | `831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403` | [.asc](./files/YLDK-CODE.asc) |
 | YLDK-CODE-NEXT | `3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E` | [.asc](./files/YLDK-CODE-NEXT.asc) |
 
+
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/footer-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="./assets/footer-light.svg"
+    />
+    <img
+      width="100%"
+      alt="May your code compile and your dreams be gentle. Made with love and a little cat magic."
+      src="./assets/footer-light.svg"
+    />
+  </picture>
+</div>
+
+<!-- --- -->
+
+<!-- Header and Footer SVG by ChatGPT 🐱 -->
