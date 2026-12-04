@@ -129,9 +129,28 @@
 
 ---
 
+## 💎 Project Collection
 
-## 🚀 Featured Projects
-> Explore my full curated project directory at **[Projects](https://github.com/YELANDAOKONG/Projects)** 📑
+<div align="center">
+  <a href="https://github.com/YELANDAOKONG/Projects">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./assets/projects-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="./assets/projects-light.svg"
+      />
+      <img
+        width="100%"
+        alt="Explore my project collection"
+        src="./assets/projects-light.svg"
+      />
+    </picture>
+  </a>
+</div>
+
 
 <!--
 
