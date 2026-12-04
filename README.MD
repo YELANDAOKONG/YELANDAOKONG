@@ -82,8 +82,13 @@
 
 <!--https://skillicons.dev/icons?i=cs,java,kotlin,nodejs,python,rust,cpp,js,ts,html,css,bootstrap,git,docker,linux,windows,vim,kubernetes,blender,godot,fastapi,flask,md,mysql,dotnet,androidstudio,rider,idea,arch,debian,ubuntu,arduino,atom,bash,c,express,mongodb,git,github,gitlab,go,jenkins,maven,neovim,nix&perline=15-->
 
+<!-- 
+
 ![Skills](https://skillicons.dev/icons?i=dotnet,cs,java,kotlin,nodejs,python,rust,cpp,js,ts,html,css,bootstrap,git,docker,linux,windows,vim,kubernetes,blender,godot,fastapi,flask,md,mysql,androidstudio,rider,idea,arch,debian,ubuntu,arduino,atom,bash,c,express,mongodb,git,github,gitlab,go,jenkins,maven,neovim,nix,kali,gradle,mint,nextjs,nuxtjs,htmx,gtk,cloudflare,figma,nginx,powershell,raspberrypi,react,vue,sqlite,unity,electron,webpack,wordpress,workers,pycharm,spring,sublime,regex,redis,postgres,pnpm,ipfs,npm,githubactions&perline=15)
 
+-->
+
+![Skills](https://skillicons.dev/icons?i=dotnet,cs,java,kotlin,python,rust,js,ts,c,cpp,go,swift,lua,html,css,nodejs,vue,react,nextjs,nuxtjs,vite,webpack,bootstrap,tailwind,htmx,spring,express,fastapi,flask,electron,gtk,tauri,wordpress,sqlite,mysql,postgres,mongodb,redis,docker,kubernetes,nginx,cloudflare,workers,ipfs,jenkins,githubactions,git,github,gitlab,linux,debian,ubuntu,arch,mint,kali,nix,windows,apple,bash,powershell,rider,visualstudio,vscode,idea,androidstudio,pycharm,clion,webstorm,vim,neovim,sublime,gradle,maven,cmake,npm,pnpm,md,regex,svg,postman,wasm,sass,pinia,arduino,raspberrypi,figma,blender,godot,unity,unreal&perline=15)
 
 ## 📈 Github Statistics
 
