@@ -147,7 +147,6 @@
 
 -->
 
-
 ## 🔐 Certificates / Public Keys
 
 <!--
@@ -160,9 +159,6 @@
 | YLDK-CODE-NEXT | `3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E` | [.asc](./files/YLDK-CODE-NEXT.asc) |
 
 -->
-
-
-## 🔐 Certificates / Public Keys
 
 > **YLDK-PUBLIC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-PUBLIC.asc)  
 > `CD05 7731 0D45 E6AF 6565 51D7 1CBC 3D7C 0A70 2D6E`
