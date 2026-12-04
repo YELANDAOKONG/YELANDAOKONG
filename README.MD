@@ -149,6 +149,26 @@
   </a>
 </div>
 
+<div align="center">
+  <a href="https://github.com/YELANDAOKONG/Skills">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./assets/skills-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="./assets/skills-light.svg"
+      />
+      <img
+        width="100%"
+        alt="Explore my agent skills"
+        src="./assets/skills-light.svg"
+      />
+    </picture>
+  </a>
+</div>
+
 <!--
 
 ## 🔏 Certificates
