@@ -161,37 +161,21 @@
 
 -->
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="25%" align="left">Key</th>
-      <th width="60%" align="left">Fingerprint</th>
-      <th width="15%" align="center">Download</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>YLDK-PUBLIC</td>
-      <td><code>CD05 7731 0D45 E6AF 6565 51D7 1CBC 3D7C 0A70 2D6E</code></td>
-      <td align="center"><a href="./files/YLDK-PUBLIC.asc">.asc</a></td>
-    </tr>
-    <tr>
-      <td>YLDK-PUBLIC-PLUS</td>
-      <td><code>8382 A4C4 7DB0 033B AB18 FD2E 9D96 9951 0960 1B29</code></td>
-      <td align="center"><a href="./files/YLDK-PUBLIC-PLUS.asc">.asc</a></td>
-    </tr>
-    <tr>
-      <td>YLDK-CODE</td>
-      <td><code>831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403</code></td>
-      <td align="center"><a href="./files/YLDK-CODE.asc">.asc</a></td>
-    </tr>
-    <tr>
-      <td>YLDK-CODE-NEXT</td>
-      <td><code>3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E</code></td>
-      <td align="center"><a href="./files/YLDK-CODE-NEXT.asc">.asc</a></td>
-    </tr>
-  </tbody>
-</table>
+
+## 🔐 Certificates / Public Keys
+
+> **YLDK-PUBLIC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-PUBLIC.asc)  
+> `CD05 7731 0D45 E6AF 6565 51D7 1CBC 3D7C 0A70 2D6E`
+
+> **YLDK-PUBLIC-PLUS** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-PUBLIC-PLUS.asc)  
+> `8382 A4C4 7DB0 033B AB18 FD2E 9D96 9951 0960 1B29`
+
+> **YLDK-CODE** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE.asc)  
+> `831F 5F28 FA98 CCB2 62F3 8FFA D6F6 BE7A 9731 4403`
+
+> **YLDK-CODE-NEXT** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-NEXT.asc)  
+> `3814 2085 29F8 8AA8 C3B4 E403 E8A2 0C4A 644D 7B3E`
+
 
 <div align="center">
   <picture>
