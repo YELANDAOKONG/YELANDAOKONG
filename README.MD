@@ -96,32 +96,31 @@
 
 <!-- https://github-status.dkos.xyz/ -->
 
-
 <div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&custom_title=Shizuku%27s%20GitHub%20Journey"
-  />
-  <img
-    width="54%"
-    alt="Shizuku's GitHub statistics"
-    src="https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=default&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&title_color=7864AC&icon_color=A75479&bg_color=F5F1FC&custom_title=Shizuku%27s%20GitHub%20Journey"
-  />
-</picture>
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=tokyonight&hide_border=true"
-  />
-  <img
-    width="43%"
-    alt="Most used languages"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=default&hide_border=true&title_color=7864AC&bg_color=F5F1FC"
-  />
-</picture>
-
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&custom_title=Shizuku%27s%20GitHub%20Journey&title_color=C4B5FD&icon_color=F2B8D0"
+    />
+    <img
+      height="170"
+      align="center"
+      alt="Shizuku's GitHub statistics"
+      src="https://github-stats-extended.vercel.app/api?username=YELANDAOKONG&show_icons=true&theme=default&hide_border=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&custom_title=Shizuku%27s%20GitHub%20Journey&title_color=7864AC&icon_color=A75479&text_color=514762&bg_color=F5F1FC&ring_color=9482C9"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=tokyonight&hide_border=true&title_color=C4B5FD"
+    />
+    <img
+      height="170"
+      align="center"
+      alt="Most used languages"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=YELANDAOKONG&layout=compact&theme=default&hide_border=true&title_color=7864AC&text_color=514762&bg_color=F5F1FC"
+    />
+  </picture>
 </div>
 
 ---
