@@ -161,9 +161,6 @@
 
 -->
 
-
-<h2>🔐 Certificates / Public Keys</h2>
-
 <table width="100%">
   <thead>
     <tr>
@@ -195,8 +192,6 @@
     </tr>
   </tbody>
 </table>
-
-
 
 <div align="center">
   <picture>
