@@ -213,18 +213,15 @@
 
 > **YLDK-CODE-CLASSIC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-CLASSIC.asc)  
 > `F4C3 B19F C019 F01B FAC8 A679 9C0D 4B09 1622 DDB8`    
-> GitHub does not accept this key: Ed448/Cv448 is not supported.
 
 > **YLDK-CODE-CLASSICGH** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-CLASSICGH.asc)  
 > `158E BD3B 63EB 1B4F B979 E0DA 6806 3528 D1F4 EF6B`    
 
 > **YLDK-CODE-HYPER-MAC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-HYPER-MAC.asc)  
 > `E024 80FF 1693 FE62 69DF AF0B CA51 E787 A319 C6BE`    
-> GitHub does not accept this key: Ed448/Cv448 and Kyber768/1024 are not supported.
 
 > **YLDK-CODE-HYPERX-MAC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-HYPERX-MAC.asc)  
 > `12BA 8ECE 2A36 4F5C 4313 E910 00F1 90E5 D35F 57F1`    
-> GitHub does not accept this key: Ed448/Cv448 and Kyber768/1024 are not supported.
 
 <!-- https://github.com/YELANDAOKONG/Certificates -->
 <!-- https://github.com/YELANDAOKONG/System -->
