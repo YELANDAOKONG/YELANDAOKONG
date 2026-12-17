@@ -223,7 +223,7 @@
 > GitHub does not accept this key: Ed448/Cv448 and Kyber768/1024 are not supported.
 
 > **YLDK-CODE-HYPERX-MAC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-HYPERX-MAC.asc)  
-> `12BA 8ECE 2A36 4F5C 4313 E910 00F1 90E5 D35F 57F1` 
+> `12BA 8ECE 2A36 4F5C 4313 E910 00F1 90E5 D35F 57F1`    
 > GitHub does not accept this key: Ed448/Cv448 and Kyber768/1024 are not supported.
 
 <!-- https://github.com/YELANDAOKONG/Certificates -->
