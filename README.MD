@@ -211,6 +211,9 @@
 > **YLDK-CODE-MAC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-MAC.asc)  
 > `DD9F 75E0 9600 5C7E B420 DEAD A918 6497 0C0C 3DED`
 
+> **YLDK-CODE-CLASSIC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-CLASSIC.asc)  
+> `F4C3 B19F C019 F01B FAC8 A679 9C0D 4B09 1622 DDB8`
+
 > **YLDK-CODE-HYPER-MAC** · [Certificate](https://raw.githubusercontent.com/YELANDAOKONG/YELANDAOKONG/main/files/YLDK-CODE-HYPER-MAC.asc)  
 > `E024 80FF 1693 FE62 69DF AF0B CA51 E787 A319 C6BE`
 
